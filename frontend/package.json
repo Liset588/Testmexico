@@ -1,0 +1,19 @@
+{
+  "name": "task-management-frontend",
+  "version": "1.0.0",
+  "description": "Interfaz de usuario para gestión de tareas",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server -c-1 -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tasks",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
